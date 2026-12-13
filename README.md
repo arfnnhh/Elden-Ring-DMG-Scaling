@@ -8,6 +8,11 @@ Proyek ini dibuat untuk **Tugas Besar Struktur Data**. Seluruh struktur data dib
 
 ---
 
+### Anggota Kelompok :
+- Sri Indrawati As Zahra (103052500013)
+- Michael Evrad Grimne. K (103052500028)
+- Arfan Hashif Hairuman (103052500101)
+
 ## Daftar Isi
 
 - [Fitur](#fitur)
